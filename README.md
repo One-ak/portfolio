@@ -1,20 +1,13 @@
-# Ansh Pratap Singh Portfolio
+# Ansh Pratap Singh · Portfolio
 
-Static personal portfolio website for Ansh Pratap Singh.
+[Visit the portfolio](https://one-ak.github.io/portfolio/)
 
-Live site: https://one-ak.github.io/portfolio/
+A static site built with HTML, CSS and JavaScript. It features Vansh Sales, MLL Agro Industries, LetsGroww and this portfolio. All illustrations, styles and scripts are local. The contact form opens a draft in the visitor's email client.
 
-## Highlights
+## Local preview
 
-- Responsive single-page portfolio built with HTML, CSS, and JavaScript.
-- Mobile-friendly navigation, project cards, experience section, and contact form.
-- Custom favicon/icon set and hardened static hosting headers.
-- Current CV download included as `Ansh_Pratap_Singh_CV.pdf`.
+Run `python3 -m http.server 8765 --bind 127.0.0.1` in the repository, then visit http://127.0.0.1:8765/.
 
-## Run Locally
+## Updates
 
-Open `index.html` directly in a browser, or serve the folder with any static server:
-
-```bash
-python3 -m http.server 8765
-```
+GitHub Pages publishes from the root of `gh-pages`. Keep it in sync with the tested revision of `main`. When replacing `Ansh_Pratap_Singh_CV.pdf`, update both download links in `index.html` with the new file version.
